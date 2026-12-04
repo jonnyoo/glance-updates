@@ -7,7 +7,7 @@
         <language>en</language>
         <item>
             <title>1.3</title>
-            <pubDate>Mon, 30 Nov 2026 10:58:00 -0500</pubDate>
+            <pubDate>Fri, 04 Dec 2026 08:08:24 -0500</pubDate>
             <link>https://tryglance.app</link>
             <sparkle:version>5</sparkle:version>
             <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
@@ -33,6 +33,7 @@
 - New light effects in onboarding and on the Places page.
 - Your chosen display is now remembered across restarts and reconnects.
 - Clearer "session locked/unlocked" wording.
+- New app icon, and a Credits section on the About page.
 
 ## Fixes
 - Fixed a rare case where the password could be typed into a text field after the Mac had already unlocked.
@@ -42,8 +43,9 @@
 - Fixed external webcams that couldn't stream at their highest resolution or wouldn't turn on at all.
 - Glance now picks a working camera when the MacBook lid is closed, and no longer tries to use an iPhone Continuity Camera on the lock screen.
 - The Camera settings page no longer lags when it opens.
+- Fixed Glance being stuck after migrating to a new Mac or restoring from Time Machine. It now offers to clear its data so you can set it up again.
 ]]></description>
-            <enclosure url="https://github.com/jonnyoo/glance/releases/download/v1.3.0/Glance.dmg" length="REPLACE_WITH_DMG_LENGTH" type="application/octet-stream" sparkle:edSignature="REPLACE_WITH_ED_SIGNATURE"/>
+            <enclosure url="https://github.com/jonnyoo/glance/releases/download/v1.3.0/Glance.dmg" length="17168631" type="application/octet-stream" sparkle:edSignature="qgkcb2sEgkLMrkwShdQKBE9p6uLOi/hvNFJJYu+WoAXOPk+ZUo30KN8ZCVbh6WfA7hKJz6p5gZTtpz4mtSPMAw=="/>
         </item>
         <item>
             <title>1.2</title>
